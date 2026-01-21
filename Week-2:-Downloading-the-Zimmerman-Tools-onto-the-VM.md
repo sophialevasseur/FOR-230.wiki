@@ -7,7 +7,7 @@
 
 * right click and extract 7 zip
 
-* Run as a powershell script
+* Run as a powershell script by right-clicking and select "Run as powershell Script
 
 Run the Zimmerman Tools Script
 * C:\Users\User\Downloads\Get-ZimmermanTools> Set-ExecutionPolicy Unrestricted
