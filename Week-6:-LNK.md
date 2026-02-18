@@ -15,10 +15,10 @@
 # Eric Zimmerman tools LECmd.exe tools commands
 * Command to analyze a lnk file
 * cd to LECmd file
-> cd C:\Users\champuser\Downloads\LECmd
+> `cd C:\Users\champuser\Downloads\LECmd`
 
 * Command to run
-> LECmd.exe -f C:\Users\champuser\AppData\Roaming\Microsoft\Windows\Recent\File_name
+> `LECmd.exe -f C:\Users\champuser\AppData\Roaming\Microsoft\Windows\Recent\File_name`
 
 ***
 <img width="681" height="87" alt="image" src="https://github.com/user-attachments/assets/9f6c76f5-2a7b-4395-be18-00abe3a45053" />
