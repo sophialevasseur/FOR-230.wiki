@@ -13,6 +13,15 @@
 <img width="1059" height="474" alt="image" src="https://github.com/user-attachments/assets/47464ac6-1469-4a5a-8a2c-8d0852bb0405" />
 
 # Eric Zimmerman tools LECmd.exe tools commands
+* Download Eric Zimmerman LECmd tool
+> https://ericzimmerman.github.io/#!index.md 
+
+***
+
+<img width="711" height="141" alt="image" src="https://github.com/user-attachments/assets/d6caddfc-274b-4958-a6f0-00e8b473559b" />
+
+***
+
 * Command to analyze a lnk file
 * cd to LECmd file
 > `cd C:\Users\champuser\Downloads\LECmd`
