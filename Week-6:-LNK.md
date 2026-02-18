@@ -26,8 +26,12 @@
 * cd to LECmd file
 > `cd C:\Users\champuser\Downloads\LECmd`
 
+* The file wont be in the recents unless you open it!
 * Command to run
 > `LECmd.exe -f C:\Users\champuser\AppData\Roaming\Microsoft\Windows\Recent\File_name`
+
+* Command to create a csv file:
+`LECmd.exe -d C:\(specify path to link files) --csv directory C:(Location you want the csv) --csvf (csv_file_name)`
 
 ***
 <img width="681" height="87" alt="image" src="https://github.com/user-attachments/assets/9f6c76f5-2a7b-4395-be18-00abe3a45053" />
@@ -92,33 +96,22 @@
 
 
 # HW HELP
-* How to analyze all the files at once
-> use the -d to see
+* How to analyze all the files at once:
+* Open the E01 with FTK Imager
+* open as an image file 
+* Go to the root file: you will have all the necessary files there
+* Export all the files to a new folder called LNK_Files
+* On cmd rather than the LECmd folder cd back and navigate to the new LNK_file folder you just made with all the files
 
-> open the E01 with FTK Imager
+* Run the command (Use the -d to see all files)
+> `LECmd.exe -d C:\(specify path to link files) --csv directory C:(Location you want the csv) --csvf (csv_file_name)`
+> `dir /a` to see all hidden files (if neccesary)
 
-> open as an image file 
+* cREATE A NEW FOLDER FOr the output files of the LNK csv folder
+* Open the csv file using Timeline Explorer
+* Find answers to hw in there!
 
-> Go to root: you will have all the files there
-
-> Export all the files to a folder called LNK_Files
-
-> On cmd rather than the LECmd folder cd back and navigate to the new LNK_file folder you just made
-
-> Run the command
-* LECmd -d C:\
-
-> dir /a to see all hidden files
-
-> cREATE A NEW FOLDER FOr the output files of the LNK csv folder
-
-> Open the csv file using Timeline Explorer
-
-* FInd answers to hw in there!
-
+## Hints (I can't remember the exact context for these)
 * network shared --> the ones with none
-
 * You can search the MAC address in the keyword search
-
-> download MSPaint in the Microsoft store so you can view the image file (cant view without this when using the Proxmox VMs)
-
+> download MSPaint in the Microsoft store so you can view the image file (can't view without this when using the Proxmox VMs)
