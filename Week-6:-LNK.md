@@ -120,8 +120,5 @@
 
 * You can search the MAC address in the keyword search
 
-
-
-
-
+> download MSPaint in the Microsoft store so you can view the image file (cant view without this when using the Proxmox VMs)
 
