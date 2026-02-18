@@ -82,10 +82,34 @@
   * Several open source perl/python scripts also available
 
 
+# HW HELP
+* How to analyze all the files at once
+> use the -d to see
 
+> open the E01 with FTK Imager
 
+> open as an image file 
 
+> Go to root: you will have all the files there
 
+> Export all the files to a folder called LNK_Files
+
+> On cmd rather than the LECmd folder cd back and navigate to the new LNK_file folder you just made
+
+> Run the command
+* LECmd -d C:\
+
+> dir /a to see all hidden files
+
+> cREATE A NEW FOLDER FOr the output files of the LNK csv folder
+
+> Open the csv file using Timeline Explorer
+
+* FInd answers to hw in there!
+
+* network shared --> the ones with none
+
+* You can search the MAC address in the keyword search
 
 
 
