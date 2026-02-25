@@ -73,7 +73,7 @@
 
 ***
 
-# Custom Destination file
+# Custom Destination file:
 * Contains one or more streams of LNK file data
   * List of “destinations”
   * Content maintained by the application.
@@ -85,7 +85,7 @@
 
 ***
 
-# Tools to parse Jump lists
+# Tools to parse Jump lists:
 * JumpList Explorer
   * https://ericzimmerman.github.io/#!index.md
 
