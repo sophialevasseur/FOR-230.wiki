@@ -106,12 +106,12 @@
 
 # Additional Reading:
 1. Forensic Analysis of Windows 7 Jump Lists
-  * http://articles.forensicfocus.com/2012/10/30/forensic-analysis-of-windows-7-jump-lists/
+    * http://articles.forensicfocus.com/2012/10/30/forensic-analysis-of-windows-7-jump-lists/
 2. A forensic insight into Windows 10 Jump Lists
-  * https://cyberforensicator.com/wp-content/uploads/2017/01/1-s2.0-S1742287616300202-main.2-14.pdf
+    * https://cyberforensicator.com/wp-content/uploads/2017/01/1-s2.0-S1742287616300202-main.2-14.pdf
 3. Windows 10 JumpList Forensics (URL)
-  * https://web.archive.org/web/20200929174835/https://www.blackbagtech.com/blog/windows-10-jump-list-forensics/
+    * https://web.archive.org/web/20200929174835/https://www.blackbagtech.com/blog/windows-10-jump-list-forensics/
 4. Jump List Analysis
-  * https://windowsir.blogspot.com/2011/12/jump-list-analysis.html
+    * https://windowsir.blogspot.com/2011/12/jump-list-analysis.html
 5. Jump List IDs
-  * https://github.com/4n6k/Jump_List_AppIDs/blob/master/4n6k_AppID_Master_List.md
+    * https://github.com/4n6k/Jump_List_AppIDs/blob/master/4n6k_AppID_Master_List.md
