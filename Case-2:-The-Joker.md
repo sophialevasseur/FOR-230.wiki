@@ -48,12 +48,37 @@
 
 ***
 
+* Question 12: 
+  * I think that the Joker ran DCode.exe. I found this information by clicking on the Jokers user profile, selecting view, then list. This showed the DCode.exe file where I was able to open the properties and see the owner.
 
+***
+<img width="579" height="366" alt="image" src="https://github.com/user-attachments/assets/f759fd62-3880-4d09-8396-64cbf5169521" />
 
+***
 
+* Question 13: 
+  * run count is 1
 
+***
+<img width="352" height="221" alt="image" src="https://github.com/user-attachments/assets/a19bc89a-19f4-48d6-ae77-3a564fc35375" />
 
+***
 
+* Question 14: 
+  * 
+
+***
+<img width="477" height="304" alt="image" src="https://github.com/user-attachments/assets/5e13593f-8528-4a7c-95e7-bce89ae4c49a" />
+
+***
+
+* Question 15: 
+  * 
+
+***
+<img width="187" height="118" alt="image" src="https://github.com/user-attachments/assets/3145031a-5f21-4187-a900-b907ae5add56" />
+
+***
 
 
 
