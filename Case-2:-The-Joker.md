@@ -38,6 +38,19 @@
 
 * Question 6: 
 
+
+***
+<img width="356" height="184" alt="image" src="https://github.com/user-attachments/assets/5010f75b-7c71-4fea-930e-60e1bdd255d0" />
+
+***
+<img width="360" height="193" alt="image" src="https://github.com/user-attachments/assets/3493ab3b-ad4d-409e-998f-742837e41c0f" />
+
+***
+<img width="579" height="162" alt="image" src="https://github.com/user-attachments/assets/c538d639-d400-4633-9baf-7e46e38269ee" />
+
+***
+
+
 * Question 7: 
 
 * Question 8: 
